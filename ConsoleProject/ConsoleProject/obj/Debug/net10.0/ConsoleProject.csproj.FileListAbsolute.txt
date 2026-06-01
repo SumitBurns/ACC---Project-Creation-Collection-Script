@@ -1,0 +1,17 @@
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\bin\Debug\net10.0\ConsoleProject.exe
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\bin\Debug\net10.0\ConsoleProject.deps.json
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\bin\Debug\net10.0\ConsoleProject.runtimeconfig.json
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\bin\Debug\net10.0\ConsoleProject.dll
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\bin\Debug\net10.0\ConsoleProject.pdb
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\obj\Debug\net10.0\ConsoleProject.csproj.AssemblyReference.cache
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\obj\Debug\net10.0\ConsoleProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\obj\Debug\net10.0\ConsoleProject.AssemblyInfoInputs.cache
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\obj\Debug\net10.0\ConsoleProject.AssemblyInfo.cs
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\obj\Debug\net10.0\ConsoleProject.csproj.CoreCompileInputs.cache
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\obj\Debug\net10.0\ConsoleP.1CDE03C2.Up2Date
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\obj\Debug\net10.0\ConsoleProject.dll
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\obj\Debug\net10.0\refint\ConsoleProject.dll
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\obj\Debug\net10.0\ConsoleProject.pdb
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\obj\Debug\net10.0\ConsoleProject.genruntimeconfig.cache
+C:\Users\schakraborty2\source\repos\ConsoleProject\ConsoleProject\obj\Debug\net10.0\ref\ConsoleProject.dll

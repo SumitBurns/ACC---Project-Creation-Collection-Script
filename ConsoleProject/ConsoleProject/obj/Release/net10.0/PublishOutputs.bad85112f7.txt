@@ -1,0 +1,6 @@
+C:\Users\schakraborty2\OneDrive - Burns & McDonnell\Desktop\AutoDeskPublish\ConsoleProject.exe
+C:\Users\schakraborty2\OneDrive - Burns & McDonnell\Desktop\AutoDeskPublish\ConsoleProject.dll
+C:\Users\schakraborty2\OneDrive - Burns & McDonnell\Desktop\AutoDeskPublish\ConsoleProject.deps.json
+C:\Users\schakraborty2\OneDrive - Burns & McDonnell\Desktop\AutoDeskPublish\ConsoleProject.runtimeconfig.json
+C:\Users\schakraborty2\OneDrive - Burns & McDonnell\Desktop\AutoDeskPublish\ConsoleProject.pdb
+C:\Users\schakraborty2\OneDrive - Burns & McDonnell\Desktop\AutoDeskPublish\Newtonsoft.Json.dll

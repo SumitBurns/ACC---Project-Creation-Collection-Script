@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\schakraborty2\\Downloads\\Script\\SumitBurns\\ACC---Project-Creation-Collection-Script\\ConsoleProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{205B8C46-72A8-7EA1-FD0B-3623B345B62A}|ConsoleProject\\ConsoleProject.csproj|c:\\users\\schakraborty2\\downloads\\script\\sumitburns\\acc---project-creation-collection-script\\consoleproject\\consoleproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{205B8C46-72A8-7EA1-FD0B-3623B345B62A}|ConsoleProject\\ConsoleProject.csproj|solutionrelative:consoleproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\schakraborty2\\Downloads\\Script\\SumitBurns\\ACC---Project-Creation-Collection-Script\\ConsoleProject\\ConsoleProject\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleProject\\Program.cs",
+              "ToolTip": "C:\\Users\\schakraborty2\\Downloads\\Script\\SumitBurns\\ACC---Project-Creation-Collection-Script\\ConsoleProject\\ConsoleProject\\Program.cs",
+              "RelativeToolTip": "ConsoleProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:04:02.186Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

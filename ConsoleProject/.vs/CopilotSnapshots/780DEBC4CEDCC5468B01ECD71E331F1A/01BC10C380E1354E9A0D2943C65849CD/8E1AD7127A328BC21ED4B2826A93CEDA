@@ -1,0 +1,113 @@
+﻿using Newtonsoft.Json.Linq;
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Net.Http;
+using System.Net.Http.Headers;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace AutodeskACCProjectsCSV
+{
+    class Program
+    {
+        static async Task Main(string[] args)
+        {
+            string accessToken = "YOUR_ACCESS_TOKEN";
+
+            string accountId = "e3da6918-2919-4eb9-9a16-e4e3fd6915ae";
+
+            string url =
+                $"https://developer.api.autodesk.com/construction/admin/v1/accounts/{accountId}/projects?limit=200";
+
+            using (HttpClient client = new HttpClient())
+            {
+                client.DefaultRequestHeaders.Authorization =
+                    new AuthenticationHeaderValue("Bearer", accessToken);
+
+                List<ProjectInfo> allProjects = new List<ProjectInfo>();
+
+                while (!string.IsNullOrEmpty(url))
+                {
+                    HttpResponseMessage response =
+                        await client.GetAsync(url);
+
+                    response.EnsureSuccessStatusCode();
+
+                    string json =
+                        await response.Content.ReadAsStringAsync();
+
+                    JObject obj = JObject.Parse(json);
+
+                    JArray results = (JArray)obj["results"];
+
+                    foreach (var item in results)
+                    {
+                        ProjectInfo project = new ProjectInfo
+                        {
+                            Id = item["id"]?.ToString(),
+                            Name = item["name"]?.ToString(),
+                            Country = item["country"]?.ToString(),
+                            Platform = item["platform"]?.ToString(),
+                            MemberCount = item["memberCount"]?.ToObject<int>() ?? 0,
+                            CompanyCount = item["companyCount"]?.ToObject<int>() ?? 0,
+                            Classification = item["classification"]?.ToString(),
+                            CreatedAt = item["createdAt"]?.ToString()
+                        };
+
+                        allProjects.Add(project);
+                    }
+
+                    url = obj["pagination"]?["nextUrl"]?.ToString();
+                }
+
+                StringBuilder csv = new StringBuilder();
+
+                // Header
+                csv.AppendLine(
+                    "Id,Name,Country,Platform,MemberCount,CompanyCount,Classification,CreatedAt");
+
+                // Rows
+                foreach (var p in allProjects)
+                {
+                    csv.AppendLine(
+                        $"\"{p.Id}\"," +
+                        $"\"{p.Name}\"," +
+                        $"\"{p.Country}\"," +
+                        $"\"{p.Platform}\"," +
+                        $"\"{p.MemberCount}\"," +
+                        $"\"{p.CompanyCount}\"," +
+                        $"\"{p.Classification}\"," +
+                        $"\"{p.CreatedAt}\"");
+                }
+
+                string filePath = "Projects.csv";
+
+                File.WriteAllText(filePath, csv.ToString());
+
+                Console.WriteLine($"CSV generated successfully.");
+                Console.WriteLine($"Total Projects: {allProjects.Count}");
+                Console.WriteLine($"Saved to: {Path.GetFullPath(filePath)}");
+            }
+        }
+    }
+
+    public class ProjectInfo
+    {
+        public string Id { get; set; }
+
+        public string Name { get; set; }
+
+        public string Country { get; set; }
+
+        public string Platform { get; set; }
+
+        public int MemberCount { get; set; }
+
+        public int CompanyCount { get; set; }
+
+        public string Classification { get; set; }
+
+        public string CreatedAt { get; set; }
+    }
+}
